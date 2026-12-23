@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="generator" content="Typelevel Laika + Helium Theme" />
+  <title>Introduction · aws-regions</title>
+  
+  <meta name="author" content="Viktor Rudebeck"/>
+  
+  
+  <meta name="description" content="Scala micro library for AWS regions, without depending on the AWS SDK."/>
+  <meta property="og:description" content="Scala micro library for AWS regions, without depending on the AWS SDK."/>
+  
+  <meta name="theme-color" content="#2b1612"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="aws-regions"/>
+  <meta property="og:title" content="Introduction"/>
+  <meta property="og:image" content="https://vlovgr.github.io/aws-regions/img/social-preview.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="aws-regions · AWS Regions for Scala"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="theme-color" content="#cf674a"/>
+  
+  
+  <link rel="icon" sizes="180x180" type="image/png" href="https://vlovgr.github.io/aws-regions/img/logo.png"/>
+  
+  <link rel="icon"  type="image/svg+xml" href="img/logo.svg"/>
+  
+  <link rel="apple-touch-icon" href="https://vlovgr.github.io/aws-regions/img/logo.png"/>
+  
+  <link rel="stylesheet" type="text/css" href="helium/site/icofont.min.css" />
+    <link rel="stylesheet" type="text/css" href="helium/site/laika-helium.css" />
+    <link rel="stylesheet" type="text/css" href="css/site.css" />
+  <script src="helium/site/laika-helium.js"></script>
+  
+  
+  <script> /* for avoiding page load transitions */ </script>
+</head>
+
+  <body>
+
+    <header id="top-bar" class="light-inverted dark-inverted">
+
+  <div class="row">
+    <button id="nav-icon" type="button" aria-label="Navigation" aria-controls="sidebar" aria-expanded="false">
+      <i class="icofont-laika navigationMenu" title="Navigation">&#xefa2;</i>
+    </button>
+
+    
+  </div>
+
+  <a class="icon-link svg-link home-link" href="index.html"><span><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="433" height="500" viewBox="0 0 433.013 500" role="img" aria-labelledby="aws-regions-logo-title">
+  <title id="aws-regions-logo-title">aws-regions</title>
+  <polygon points="216.506,0 433.013,125 433.013,375 216.506,500 0,375 0,125" fill="#F4A58F"/>
+  <path d="M313.89,208.62A132,100 -16 0 0 60.11,281.38A132,39.6 -16 0 0 313.89,208.62ZM269.44,182.44C269.46,201.55 269.48,220.67 269.5,239.78C274.03,247.5 278.56,255.21 283.1,262.92C285.87,259.26 288.05,255.77 291.42,251.93C295.67,247.09 301.34,241.16 307.01,236.57C312.74,231.94 319.56,228.05 325.64,224.31C331.28,220.85 336.68,217.73 342.24,214.83C347.62,212.01 353.63,209.81 358.46,207.1C362.63,204.76 366.66,202.48 369.68,199.79C372.22,197.51 374.2,194.83 375.76,192.41C377.05,190.4 377.69,188.44 378.66,186.46C378.9,183.14 380.14,179.77 379.39,176.52C378.57,172.92 376.25,168.87 373.3,165.97C369.99,162.72 365.11,160.13 359.9,158.55C353.63,156.64 345.32,155.3 337.85,156.67C329.31,158.25 319.71,166 311.76,169.28C305.37,171.91 300.47,173.36 294.05,175.38C286.55,177.75 277.64,180.09 269.44,182.44ZM240.44,263.48C241.67,273.71 244.45,284 244.12,294.18C243.79,304.33 241.97,314.74 238.47,324.48C234.82,334.61 228.59,344.33 222.27,353.71C215.7,363.44 207.51,372.64 199.57,381.72C191.57,390.88 182.82,399.5 174.44,408.39C187.6,401.89 201.32,397.02 213.92,388.88C227.25,380.25 241.11,369.5 252.03,357.46C262.89,345.48 272.87,330.89 279.31,316.86C285.24,303.94 289.67,289.62 290.36,276.82C290.98,265.29 286.73,254.64 284.92,243.55C270.09,250.2 255.27,256.84 240.44,263.48ZM80.47,287.84C75.15,295.51 69.52,303.96 64.53,310.85C60.34,316.63 55.24,321.4 52.64,326.55C50.54,330.71 48.19,335.37 49,338.86C49.75,342.09 53.19,345.66 56.45,346.97C60.14,348.44 65.75,347.73 70.51,346.01C76.61,343.79 82.97,337.69 89.16,332.46C96.13,326.59 103.55,319.43 109.97,312.16C116.44,304.82 121.86,296.46 127.8,288.61C112.02,288.35 96.24,288.1 80.47,287.84Z" fill="#CF674A"/>
+  <path d="M320.89,203.62A132,100 -16 0 0 67.11,276.38A132,39.6 -16 0 0 320.89,203.62ZM276.44,177.44C276.46,196.55 276.48,215.67 276.5,234.78C281.03,242.5 285.56,250.21 290.1,257.92C292.87,254.26 295.05,250.77 298.42,246.93C302.67,242.09 308.34,236.16 314.01,231.57C319.74,226.94 326.56,223.05 332.64,219.31C338.28,215.85 343.68,212.73 349.24,209.83C354.62,207.01 360.63,204.81 365.46,202.1C369.63,199.76 373.66,197.48 376.68,194.79C379.22,192.51 381.2,189.83 382.76,187.41C384.05,185.4 384.69,183.44 385.66,181.46C385.9,178.14 387.14,174.77 386.39,171.52C385.57,167.92 383.25,163.87 380.3,160.97C376.99,157.72 372.11,155.13 366.9,153.55C360.63,151.64 352.32,150.3 344.85,151.67C336.31,153.25 326.71,161 318.76,164.28C312.37,166.91 307.47,168.36 301.05,170.38C293.55,172.75 284.64,175.09 276.44,177.44ZM247.44,258.48C248.67,268.71 251.45,279 251.12,289.18C250.79,299.33 248.97,309.74 245.47,319.48C241.82,329.61 235.59,339.33 229.27,348.71C222.7,358.44 214.51,367.64 206.57,376.72C198.57,385.88 189.82,394.5 181.44,403.39C194.6,396.89 208.32,392.02 220.92,383.88C234.25,375.25 248.11,364.5 259.03,352.46C269.89,340.48 279.87,325.89 286.31,311.86C292.24,298.94 296.67,284.62 297.36,271.82C297.98,260.29 293.73,249.64 291.92,238.55C277.09,245.2 262.27,251.84 247.44,258.48ZM87.47,282.84C82.15,290.51 76.52,298.96 71.53,305.85C67.34,311.63 62.24,316.4 59.64,321.55C57.54,325.71 55.19,330.37 56,333.86C56.75,337.09 60.19,340.66 63.45,341.97C67.14,343.44 72.75,342.73 77.51,341.01C83.61,338.79 89.97,332.69 96.16,327.46C103.13,321.59 110.55,314.43 116.97,307.16C123.44,299.82 128.86,291.46 134.8,283.61C119.02,283.35 103.24,283.1 87.47,282.84Z" fill="#2B1612"/>
+  <path d="M73.83,274.4C74.43,276.15 76.44,277.04 78.04,277.64C82.17,279.21 86.76,279.63 91.13,279.86C105.71,280.65 120.44,278.75 134.81,276.52C130.93,261.77 129.23,246.37 129.65,231.13C118.11,232.92 106.37,234.32 94.67,234.09C88.42,233.97 80.73,233.76 75.3,230.19C70.49,244.46 69.79,259.86 73.83,274.4ZM140.76,275.54C159.84,272.28 178.72,267.8 197.34,262.54C193.17,247.99 189,233.43 184.82,218.87C168.64,223.4 152.25,227.31 135.68,230.15C135.13,245.41 136.87,260.78 140.76,275.54ZM203.11,260.89C221.69,255.48 240.08,249.27 257.98,241.93C253.46,227.35 246.79,213.39 238.23,200.74C222.68,207.12 206.71,212.48 190.59,217.22C194.76,231.78 198.94,246.33 203.11,260.89ZM263.55,239.61C277.4,233.67 291.51,227.26 303.73,218.32C307.04,215.89 310.47,213.18 312.81,209.75C313.64,208.53 314.49,207.02 314.14,205.49C309.86,191.02 301.1,178.34 289.46,168.78C286.53,175.16 279.35,179.69 273.65,183.29C264.23,189.22 254.09,194 243.87,198.38C252.31,211.08 259.03,225.04 263.55,239.61ZM77.5,224.28C78.81,225.8 81.2,226.41 83.06,226.86C86.89,227.77 90.87,228.02 94.79,228.09C106.53,228.32 118.35,226.89 129.92,225.02C130.78,210.83 133.55,196.62 138.61,183.32C132.59,184.16 126.45,184.77 120.36,184.55C116.6,184.41 112.45,184.06 109.22,181.93C95.66,193.46 84.43,207.84 77.5,224.28ZM136,224C151.9,221.22 167.63,217.45 183.17,213.11C179.63,200.77 176.09,188.42 172.55,176.08C163.64,178.55 154.61,180.65 145.5,182.24C140,195.45 136.98,209.74 136,224ZM188.93,211.45C204.41,206.9 219.75,201.77 234.7,195.7C226.32,184.13 216.19,173.6 204.52,165.32C195.95,168.8 187.19,171.8 178.32,174.43C181.86,186.77 185.4,199.11 188.93,211.45ZM240.4,193.34C251.67,188.6 262.98,183.32 273.14,176.46C276.21,174.38 279.27,172.12 281.78,169.36C282.89,168.15 284.21,166.62 284.47,164.94C269.88,154.66 252.73,148.42 235.13,145.83C233.38,149.63 229.64,152.28 226.24,154.5C221.41,157.65 216.2,160.23 210.94,162.58C222.28,171.18 232.15,181.76 240.4,193.34ZM114.35,177.74C117.53,178.69 121.07,178.65 124.35,178.57C130.03,178.43 135.69,177.72 141.3,176.86C144.85,169.03 149.33,161.48 155.05,155.03C140.47,160.57 126.67,168.16 114.35,177.74ZM148.56,175.58C156.07,174.15 163.52,172.36 170.9,170.32C169.22,164.47 167.55,158.63 165.87,152.79C158.52,159.05 152.92,167.01 148.56,175.58ZM176.66,168.66C184,166.49 191.27,164.05 198.4,161.29C190.16,156.33 181.2,152.55 171.64,151.13C173.31,156.98 174.99,162.82 176.66,168.66ZM205.23,158.52C210.45,156.29 215.62,153.89 220.51,151C223.33,149.33 226.37,147.48 228.55,144.99C213.03,143.4 197.3,144.27 182,147.31C190.28,149.74 198.07,153.77 205.23,158.52Z" fill="#AD2E37"/>
+  <path d="M116.17,172.61C89.25,192.39 66.91,223.1 68.2,257.87C68.35,262.08 68.87,266.28 69.74,270.4C70.16,272.38 70.44,274.74 71.5,276.52C72.86,278.82 75.6,280.03 78.03,280.82C86.68,283.63 96.56,283.28 105.52,282.78C93.76,267.28 88.01,248.43 89.89,228.98C91.94,207.73 102.33,188.51 116.17,172.61Z" fill="#2B1612" fill-opacity="0.35"/>
+  <path d="M287.63,280.76C284.44,290.86 282.28,301.28 278.55,311.21C274.55,321.88 268.26,331.47 261.09,340.28C253.79,349.24 245.61,357.69 236.49,364.81C227.58,371.78 217.93,377.71 208.74,384.29C217.07,376.72 225.94,369.76 234.21,362.12C242.51,354.45 250.07,345.88 257.21,337.12C264.11,328.64 270.56,319.71 275.3,309.83C279.85,300.33 283.24,290.33 287.63,280.76ZM385.24,181.78C383.49,184.25 381.27,185.23 378.58,186.47C375.25,188 371.87,189.41 368.48,190.8C364.81,192.31 361.1,193.73 357.39,195.14C354.5,196.24 351.08,198.05 347.98,198.31C350.36,196.31 354.08,195.22 356.9,193.96C360.52,192.34 364.16,190.79 367.76,189.14C371.07,187.63 374.38,186.12 377.62,184.47C380.22,183.15 382.23,181.78 385.24,181.78Z" fill="#CF674A"/>
+  <circle cx="351.09" cy="173.44" r="9" fill="#F4A58F"/>
+  <circle cx="353.59" cy="172.73" r="5.5" fill="#2B1612"/>
+  <circle cx="354.89" cy="170.33" r="2" fill="#F4A58F"/>
+</svg>
+</span>aws-regions</a>
+
+  <div class="row links">
+    
+    <a class="icon-link svg-link" href="api/com/magine/aws.html"><span class="scaladoc" title="Scaladoc"><svg class="svg-icon" width="100%" height="100%" viewBox="-2.234 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!--
+    Scaladoc logo from Scala 3 (https://github.com/scala/scala3)
+    Copyright 2012-2026 EPFL
+    Copyright 2012-2026 Lightbend, Inc. dba Akka
+    Licensed under Apache 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+    Changes: kept only the logo part, cut out the Scala logo, removed hidden shading
+  -->
+  <g class="svg-shape">
+    <path fill-rule="evenodd" d="M11.5308 4.90971V15.0071C11.5308 15.2704 11.4262 15.523 11.24 15.7092C11.0538 15.8954 10.8013 16 10.538 16H0.981693C0.796702 16.0013 0.615271 15.9491 0.4592 15.8498C0.318358 15.761 0.202352 15.6379 0.122042 15.492C0.0417313 15.3462 -0.000258878 15.1823 1.20084e-06 15.0158V0.992875C1.20084e-06 0.729552 0.104606 0.477014 0.290804 0.290816C0.477001 0.104618 0.729539 1.33479e-05 0.992863 1.33479e-05H6.63728C6.68899 -0.000456014 6.74005 0.0114593 6.78621 0.0347633L6.80358 0.0422095L6.82592 0.0546201C6.84079 0.0622531 6.85457 0.0718547 6.86688 0.0831653L11.4589 4.67515C11.4787 4.69916 11.495 4.72591 11.5073 4.75458C11.5261 4.80403 11.5341 4.85691 11.5308 4.90971ZM1.86908 7.37446V10.3059C1.86908 10.0577 9.68786 9.5724 9.68786 8.35118V5.41479C9.68786 6.63601 1.86908 7.12376 1.86908 7.36825M9.68414 3.93054V4.43814C9.68414 5.65936 1.86536 6.14834 1.86536 6.39035V3.46141C1.86536 3.28642 5.8579 2.98732 8.13528 2.38416L9.68414 3.93054ZM1.86908 11.2765V14.2067C1.86908 13.9584 9.68786 13.4744 9.68786 12.2532V9.32178C9.68786 10.543 1.86908 11.032 1.86908 11.2765Z"/>
+    <path d="M11.5309 4.9097V5.68538C11.5289 5.49046 11.4506 5.30408 11.3128 5.16624C11.175 5.02841 10.9886 4.95012 10.7937 4.94818H6.94631C6.89383 4.94496 6.84256 4.93108 6.79562 4.9074C6.74868 4.88371 6.70705 4.85071 6.67328 4.81042C6.63578 4.76439 6.6102 4.70983 6.59881 4.65156C6.59258 4.62513 6.58967 4.59804 6.59013 4.57089V0.744651C6.59013 0.54823 6.51253 0.35976 6.37422 0.220289C6.23591 0.080818 6.0481 0.00164237 5.85168 5.52132e-06H6.62736C6.67984 -0.000294065 6.73167 0.0116018 6.77877 0.0347555L6.79614 0.0422017L6.81848 0.0546123C6.83335 0.0622453 6.84713 0.0718469 6.85944 0.0831574L11.4514 4.67514C11.4713 4.69915 11.4876 4.7259 11.4998 4.75457C11.5212 4.80346 11.5317 4.85637 11.5309 4.9097Z"/>
+  </g>
+</svg></span></a>
+    
+    <a class="icon-link svg-link" href="https://github.com/vlovgr/aws-regions"><span class="github" title="GitHub"><svg class="svg-icon" width="100%" height="100%" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!--
+    Bootstrap Icons (https://icons.getbootstrap.com/)
+    Copyright 2019-2024 The Bootstrap Authors
+    Licensed under MIT (https://github.com/twbs/icons/blob/main/LICENSE)
+  -->
+  <g class="svg-shape">
+    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+  </g>
+</svg></span></a>
+    
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const navIcon = document.getElementById("nav-icon");
+      const sidebar = document.getElementById("sidebar");
+      if (navIcon && sidebar) {
+        new MutationObserver(() => {
+          navIcon.setAttribute("aria-expanded", sidebar.classList.contains("nav-open"));
+        }).observe(sidebar, { attributeFilter: ["class"] });
+      }
+    });
+  </script>
+
+</header>
+
+    
+    <nav id="sidebar">
+
+  <div class="row">
+    
+    <a class="icon-link svg-link" href="api/com/magine/aws.html"><span class="scaladoc" title="Scaladoc"><svg class="svg-icon" width="100%" height="100%" viewBox="-2.234 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!--
+    Scaladoc logo from Scala 3 (https://github.com/scala/scala3)
+    Copyright 2012-2026 EPFL
+    Copyright 2012-2026 Lightbend, Inc. dba Akka
+    Licensed under Apache 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+    Changes: kept only the logo part, cut out the Scala logo, removed hidden shading
+  -->
+  <g class="svg-shape">
+    <path fill-rule="evenodd" d="M11.5308 4.90971V15.0071C11.5308 15.2704 11.4262 15.523 11.24 15.7092C11.0538 15.8954 10.8013 16 10.538 16H0.981693C0.796702 16.0013 0.615271 15.9491 0.4592 15.8498C0.318358 15.761 0.202352 15.6379 0.122042 15.492C0.0417313 15.3462 -0.000258878 15.1823 1.20084e-06 15.0158V0.992875C1.20084e-06 0.729552 0.104606 0.477014 0.290804 0.290816C0.477001 0.104618 0.729539 1.33479e-05 0.992863 1.33479e-05H6.63728C6.68899 -0.000456014 6.74005 0.0114593 6.78621 0.0347633L6.80358 0.0422095L6.82592 0.0546201C6.84079 0.0622531 6.85457 0.0718547 6.86688 0.0831653L11.4589 4.67515C11.4787 4.69916 11.495 4.72591 11.5073 4.75458C11.5261 4.80403 11.5341 4.85691 11.5308 4.90971ZM1.86908 7.37446V10.3059C1.86908 10.0577 9.68786 9.5724 9.68786 8.35118V5.41479C9.68786 6.63601 1.86908 7.12376 1.86908 7.36825M9.68414 3.93054V4.43814C9.68414 5.65936 1.86536 6.14834 1.86536 6.39035V3.46141C1.86536 3.28642 5.8579 2.98732 8.13528 2.38416L9.68414 3.93054ZM1.86908 11.2765V14.2067C1.86908 13.9584 9.68786 13.4744 9.68786 12.2532V9.32178C9.68786 10.543 1.86908 11.032 1.86908 11.2765Z"/>
+    <path d="M11.5309 4.9097V5.68538C11.5289 5.49046 11.4506 5.30408 11.3128 5.16624C11.175 5.02841 10.9886 4.95012 10.7937 4.94818H6.94631C6.89383 4.94496 6.84256 4.93108 6.79562 4.9074C6.74868 4.88371 6.70705 4.85071 6.67328 4.81042C6.63578 4.76439 6.6102 4.70983 6.59881 4.65156C6.59258 4.62513 6.58967 4.59804 6.59013 4.57089V0.744651C6.59013 0.54823 6.51253 0.35976 6.37422 0.220289C6.23591 0.080818 6.0481 0.00164237 5.85168 5.52132e-06H6.62736C6.67984 -0.000294065 6.73167 0.0116018 6.77877 0.0347555L6.79614 0.0422017L6.81848 0.0546123C6.83335 0.0622453 6.84713 0.0718469 6.85944 0.0831574L11.4514 4.67514C11.4713 4.69915 11.4876 4.7259 11.4998 4.75457C11.5212 4.80346 11.5317 4.85637 11.5309 4.9097Z"/>
+  </g>
+</svg></span></a>
+    
+    <a class="icon-link svg-link" href="https://github.com/vlovgr/aws-regions"><span class="github" title="GitHub"><svg class="svg-icon" width="100%" height="100%" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!--
+    Bootstrap Icons (https://icons.getbootstrap.com/)
+    Copyright 2019-2024 The Bootstrap Authors
+    Licensed under MIT (https://github.com/twbs/icons/blob/main/LICENSE)
+  -->
+  <g class="svg-shape">
+    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+  </g>
+</svg></span></a>
+    
+  </div>
+
+  <ul class="nav-list">
+    <li class="level1 nav-leaf"><a href="overview.html">Overview</a></li>
+    <li class="level1 active nav-leaf"><a href="#">Introduction</a></li>
+    <li class="level1 nav-header">integrations</li>
+    <li class="level2 nav-leaf"><a href="integrations/circe.html">circe</a></li>
+    <li class="level2 nav-leaf"><a href="integrations/ciris.html">ciris</a></li>
+  </ul>
+
+</nav>
+
+    <div id="container">
+
+      
+<nav id="page-nav">
+  <p class="header"><a href="#">Introduction</a></p>
+
+  <ul class="nav-list">
+  </ul>
+
+  <p class="footer"><a href="https://github.com/vlovgr/aws-regions/tree/main/docs/introduction.md"><i class="icofont-laika edit" title="Edit">&#xef10;</i>Source for this page</a></p>
+</nav>
+
+
+      <main class="content">
+
+        <h1 id="introduction" class="title">Introduction</h1>
+        <p>Use the constants in <a class="api" href="api/com/magine/aws/Region$.html">Region</a> for known regions, or <code>Region.apply</code> with a region code. Region codes of known regions are case-insensitive.</p>
+        <pre class="keep-together pdf epub"><code class="nohighlight"><span class="keyword">import</span><span> </span><span class="identifier">com</span><span>.</span><span class="identifier">magine</span><span>.</span><span class="identifier">aws</span><span>.</span><span class="type-name">Region</span><span>
+
+</span><span class="type-name">Region</span><span>.</span><span class="type-name">EU_WEST_1</span><span>
+</span><span class="comment">// res0: Region = eu-west-1
+</span><span>
+</span><span class="type-name">Region</span><span>(</span><span class="string-literal">&quot;eu-west-1&quot;</span><span>) == </span><span class="type-name">Region</span><span>.</span><span class="type-name">EU_WEST_1</span><span>
+</span><span class="comment">// res1: Boolean = true
+</span><span>
+</span><span class="type-name">Region</span><span>(</span><span class="string-literal">&quot;EU-WEST-1&quot;</span><span>) == </span><span class="type-name">Region</span><span>.</span><span class="type-name">EU_WEST_1</span><span>
+</span><span class="comment">// res2: Boolean = true</span></code></pre>
+        <p>Use <code>Region.valid</code> to only accept known regions, since <code>Region.apply</code> accepts any region code. Failures are returned as an <a class="api" href="api/com/magine/aws/InvalidRegion.html">InvalidRegion</a>.</p>
+        <pre class="keep-together pdf epub"><code class="nohighlight"><span class="type-name">Region</span><span>.</span><span class="identifier">valid</span><span>(</span><span class="string-literal">&quot;eu-west-1&quot;</span><span>)
+</span><span class="comment">// res3: Either[InvalidRegion, Region] = Right(eu-west-1)
+</span><span>
+</span><span class="type-name">Region</span><span>.</span><span class="identifier">valid</span><span>(</span><span class="string-literal">&quot;eu-west-4&quot;</span><span>)
+</span><span class="comment">// res4: Either[InvalidRegion, Region] = Left(com.magine.aws.InvalidRegion: Invalid region: eu-west-4)</span></code></pre>
+        <p>All known regions are available in <code>Region.values</code>, with <code>isGlobal</code> set for global regions.</p>
+        <pre class="keep-together pdf epub"><code class="nohighlight"><span class="type-name">Region</span><span>.</span><span class="identifier">values</span><span>.</span><span class="identifier">filter</span><span>(</span><span class="identifier">_</span><span>.</span><span class="identifier">isGlobal</span><span>)
+</span><span class="comment">// res5: Vector[Region] = Vector(aws-global, aws-cn-global, aws-us-gov-global, aws-iso-global, aws-iso-b-global)</span></code></pre>
+
+        
+
+      </main>
+
+    </div>
+
+  </body>
+
+</html>
